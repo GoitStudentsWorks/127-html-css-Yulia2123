@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/it-forge/",
+    "build": "vite build --base=/127-html-css-Yulia2123/",
     "preview": "vite preview"
   },
   "devDependencies": {
